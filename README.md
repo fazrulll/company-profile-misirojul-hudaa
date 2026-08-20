@@ -1,12 +1,12 @@
-# 🕌 Website Profile MI Sirojul Huda
+# Website Profile MI Sirojul Huda
 
 Website resmi **Madrasah Ibtidaiyah (MI) Sirojul Huda** — Kp. Pasir Ipis, Desa SituDaun, Kecamatan Tenjolaya, Kabupaten Bogor. Dibangun menggunakan PHP Native dengan desain modern, responsif, dan mendukung **Dark Mode**.
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
-### 🌐 Halaman Publik (Frontend)
+###  Halaman Publik (Frontend)
 | Halaman | Deskripsi |
 |---|---|
 | **Beranda** | Hero section, sambutan kepala madrasah, statistik animasi counter (siswa, guru, prestasi, tahun berdiri), keunggulan madrasah, cuplikan berita & galeri terbaru |
@@ -16,7 +16,7 @@ Website resmi **Madrasah Ibtidaiyah (MI) Sirojul Huda** — Kp. Pasir Ipis, Desa
 | **Galeri** | Grid foto dokumentasi kegiatan dengan **lightbox** (klik untuk perbesar) dan **pagination** |
 | **Kontak** | Formulir kirim pesan (tersimpan ke database), integrasi **Google Maps**, dan tombol **Kirim via WhatsApp** langsung |
 
-### 🔒 Panel Admin (Backend)
+###  Panel Admin (Backend)
 | Fitur Admin | Deskripsi |
 |---|---|
 | **Dashboard** | Ringkasan statistik website |
@@ -30,23 +30,23 @@ Website resmi **Madrasah Ibtidaiyah (MI) Sirojul Huda** — Kp. Pasir Ipis, Desa
 | **Ganti Password** | Ubah password akun admin |
 | **Backup Database** | Export/backup database langsung dari panel admin |
 
-### 🎨 Fitur Tambahan
-- **🌙 Dark Mode** — Toggle tema gelap/terang, preferensi tersimpan di `localStorage`
-- **📱 Responsif** — Desain mobile-friendly dengan hamburger menu
-- **🖼️ Lightbox** — Klik gambar untuk melihat dalam ukuran penuh
-- **⬆️ Scroll to Top** — Tombol kembali ke atas yang muncul saat scroll ke bawah
-- **🎨 Tema Dinamis** — Warna utama website bisa diubah dari panel admin
-- **🔧 Maintenance Mode** — Aktifkan mode pemeliharaan dari admin, pengunjung akan melihat halaman khusus sementara admin tetap bisa mengakses website
-- **💬 Integrasi WhatsApp** — Kirim pesan kontak langsung via WhatsApp
-- **🔐 Login dengan Recovery PIN** — Lupa password? Reset menggunakan PIN pemulihan
-- **👤 Auto Seeding** — Akun admin default otomatis dibuat saat pertama kali dijalankan
-- **🗄️ Auto Migration** — Kolom database baru ditambahkan secara otomatis jika belum ada
-- **📊 Visitor Tracking** — Setiap kunjungan halaman publik tercatat otomatis ke database
-- **🔄 Dual Database Config** — Deteksi otomatis environment localhost atau hosting online
+###  Fitur Tambahan
+- **Dark Mode** — Toggle tema gelap/terang, preferensi tersimpan di `localStorage`
+- **Responsif** — Desain mobile-friendly dengan hamburger menu
+- **Lightbox** — Klik gambar untuk melihat dalam ukuran penuh
+- **Scroll to Top** — Tombol kembali ke atas yang muncul saat scroll ke bawah
+- **Tema Dinamis** — Warna utama website bisa diubah dari panel admin
+- **Maintenance Mode** — Aktifkan mode pemeliharaan dari admin, pengunjung akan melihat halaman khusus sementara admin tetap bisa mengakses website
+- **Integrasi WhatsApp** — Kirim pesan kontak langsung via WhatsApp
+- **Login dengan Recovery PIN** — Lupa password? Reset menggunakan PIN pemulihan
+- **Auto Seeding** — Akun admin default otomatis dibuat saat pertama kali dijalankan
+- **Auto Migration** — Kolom database baru ditambahkan secara otomatis jika belum ada
+- **Visitor Tracking** — Setiap kunjungan halaman publik tercatat otomatis ke database
+- **Dual Database Config** — Deteksi otomatis environment localhost atau hosting online
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 | Kategori | Teknologi |
 |---|---|
@@ -59,7 +59,7 @@ Website resmi **Madrasah Ibtidaiyah (MI) Sirojul Huda** — Kp. Pasir Ipis, Desa
 
 ---
 
-## 🚀 Cara Instalasi
+## Cara Instalasi
 
 ### Prasyarat
 - Web server lokal: **XAMPP**, **MAMP**, atau **WAMP**
@@ -102,11 +102,11 @@ Website resmi **Madrasah Ibtidaiyah (MI) Sirojul Huda** — Kp. Pasir Ipis, Desa
 |---|---|---|
 | `admin` | `password123` | `123456` |
 
-> ⚠️ **Penting:** Segera ubah password dan recovery PIN setelah login pertama kali!
+>  **Penting:** Segera ubah password dan recovery PIN setelah login pertama kali!
 
 ---
 
-## 📁 Struktur Direktori
+##  Struktur Direktori
 
 ```
 Mi_Sirojul_Huda/
@@ -154,7 +154,7 @@ Mi_Sirojul_Huda/
 
 ---
 
-## 🗃️ Struktur Database
+## Struktur Database
 
 Database terdiri dari **6 tabel**:
 
@@ -170,7 +170,7 @@ Database terdiri dari **6 tabel**:
 
 ---
 
-## 📝 Catatan Penting
+## Catatan Penting
 
 - Pastikan folder `uploads/` beserta subfoldernya memiliki **permission write** agar upload gambar berfungsi dengan baik.
 - File `config/database.php` sudah mendukung **deteksi otomatis** antara localhost dan hosting online — cukup isi kredensial hosting di bagian yang sudah disediakan.
